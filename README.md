@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-iru-tir-international-mcp -->
-[![MCP Scorecard: 84/100](https://img.shields.io/badge/proofof.ai-84%2F100-5b21b6)](https://proofof.ai/scorecard/meok-iru-tir-international-mcp.html)
 
 # meok-iru-tir-international-mcp
 
@@ -74,7 +73,6 @@ meok-iru-tir-international-mcp
 ## License
 
 MIT © 2026 Nicholas Templeman / MEOK AI Labs · [haulage.app](https://haulage.app)
-
 
 <!-- GEO-FOOTER:v1 -->
 
